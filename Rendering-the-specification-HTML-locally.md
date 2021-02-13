@@ -1,0 +1,1 @@
+`commonmarker --render-option=UNSAFE ./specification.md > ./specification.html`
